@@ -1,0 +1,12 @@
+{
+  "name": "admin-template",
+  "version": "1.0.0",
+  "description": "通用管理后台模板",
+  "scripts": {
+    "backend": "cd backend && npm start",
+    "backend:dev": "cd backend && npx nodemon app.js"
+  },
+  "keywords": ["admin", "template", "management"],
+  "author": "",
+  "license": "ISC"
+}

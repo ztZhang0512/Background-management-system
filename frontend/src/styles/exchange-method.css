@@ -1,0 +1,66 @@
+:root{
+  --tag-exchange-bg: #FFF0E8;
+  --tag-exchange-color: #096DD9;
+  --tag-share-bg: #fff0e8;
+  --tag-share-color: #ff5000;
+}
+
+/* Common small tag style used across the app */
+.tag-exchange, .card-price-exchange, .item-price-exchange {
+  background: var(--tag-exchange-bg);
+  color: var(--tag-exchange-color) !important;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 12px;
+  display: inline-block;
+}
+
+.tag-share, .card-price-share, .item-price-share {
+  background: var(--tag-share-bg);
+  color: var(--tag-share-color) !important;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 12px;
+  display: inline-block;
+}
+
+.card-price.card-price-exchange, .card-price-exchange {
+  background: var(--tag-exchange-bg) !important;
+  color: var(--tag-exchange-color) !important;
+}
+.card-price.card-price-share, .card-price-share {
+  background: var(--tag-share-bg) !important;
+  color: var(--tag-share-color) !important;
+}
+.tag-exchange {
+  background: var(--tag-exchange-bg) !important;
+  color: var(--tag-exchange-color) !important;
+}
+.tag-share {
+  background: var(--tag-share-bg) !important;
+  color: var(--tag-share-color) !important;
+}
+
+.rec-price.card-price-exchange, .rec-price.card-price-exchange * {
+  background: var(--tag-exchange-bg) !important;
+  color: var(--tag-exchange-color) !important;
+  padding: 2px 8px !important;
+  border-radius: 12px !important;
+}
+.rec-price.card-price-share, .rec-price.card-price-share * {
+  background: var(--tag-share-bg) !important;
+  color: var(--tag-share-color) !important;
+  padding: 2px 8px !important;
+  border-radius: 12px !important;
+}
+
+.item-type, .card-price, .item-price {
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 12px;
+}
+
+.card-price { margin-top: 6px; }
+
+.order-item-card .item-type { font-size: 13px; }
+
